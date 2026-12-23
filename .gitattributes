@@ -1,0 +1,19 @@
+# Rules apply only to first-party files; the vendored upstream tree keeps its own attributes.
+/README.md text eol=lf
+/THIRD_PARTY_NOTICES.md text eol=lf
+/LICENSE text eol=lf
+/.gitignore text eol=lf
+/.gitattributes text eol=lf
+/build.ps1 text eol=lf
+/docs/** text eol=lf
+/scripts/*.cmd text eol=crlf
+/scripts/*.ps1 text eol=lf
+/src/** text eol=crlf
+/tools/**/*.ps1 text eol=lf
+/tools/**/*.md text eol=lf
+/tools/**/*.cs text eol=crlf
+*.exe binary
+*.dll binary
+*.pri binary
+*.png binary
+*.jpeg binary

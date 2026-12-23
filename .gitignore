@@ -1,0 +1,11 @@
+# TaskbarClear writes its log next to the executable.
+*.log
+
+# Generated experiment captures and helper binaries.
+/artifacts/
+
+# Editor / OS metadata.
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
