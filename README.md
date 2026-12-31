@@ -2,9 +2,7 @@
 
 一个**不常驻后台进程**的 Windows 11 任务栏透明工具：运行一次，把外观写入当前 `explorer.exe` 的 XAML 任务栏，随后工具自身立即退出。
 
-透明效果由 explorer 进程内的 XAML 属性维持，不依赖守护进程或常驻托盘图标。本项目基于对 [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) 2026.4 的分析与实验实现，与 TranslucentTB 官方无隶属关系。
-
-> 当前仓库：<https://github.com/SangonomiyaSomi/Windows-TTB>
+透明效果由 explorer 进程内的 XAML 属性维持，不依赖守护进程或常驻托盘图标。
 
 ## 功能概览
 
